@@ -20,7 +20,8 @@
                 id: number,
                 street: string,
                 city_id: number,
-                country: string, // Only Belgium
+                house_number: string,
+                country: string, // Only belgium
             }
         ],
     ]
@@ -46,7 +47,8 @@
             id: number,
             street: string,
             city_id: number,
-            country: string, // Only Belgium
+            house_number: string,
+            country: string, // Only belgium
         }
     ],
 }
@@ -68,6 +70,7 @@
         {
             street: string,
             city_id: number,
+            house_number: string,
             country: string, // Only belgium
         }
     ],
