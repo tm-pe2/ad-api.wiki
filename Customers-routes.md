@@ -8,76 +8,75 @@
 {
     [
         id: number,
-        user_id: number,
-        start_date: Date,
-        end_date: Date,
-        tariff_id: number,
-        estimation_id: number,
-        address: {
-            id: number,
-            street: string,
-            city_id: number,
-            country: string, // Only Belgium
-        },
+        first_name: string,
+        last_name: string,
+        birth_date: Date,
+        email: string,
+        phone_number: string,
+        national_registry_number: string,
+        role_ids: UserRole[],
+        addresses: [
+            {
+                id: number,
+                street: string,
+                city_id: number,
+                country: string, // Only Belgium
+            }
+        ],
     ]
 }
 ```
 
-## GET /self
-
-### OK response
-
-```ts
-{
-    [
-        id: number,
-        user_id: number,
-        start_date: Date,
-        end_date: Date,
-        tariff_id: number,
-        estimation_id: number,
-        address: {
-            id: number,
-            street: string,
-            city_id: number,
-            country: string, // Only Belgium
-        },
-    ]
-}
-```
-
-## GET /contract_id
+## GET /user_id
 
 ### OK response
 
 ```ts
 {
     id: number,
-    user_id: number,
-    start_date: Date,
-    end_date: Date,
-    tariff_id: number,
-    estimation_id: number,
-    address: {
-        id: number,
-        street: string,
-        city_id: number,
-        country: string, // Only Belgium
-    },
+    first_name: string,
+    last_name: string,
+    birth_date: Date,
+    email: string,
+    phone_number: string,
+    national_registry_number: string,
+    role_ids: UserRole[],
+    addresses: [
+        {
+            id: number,
+            street: string,
+            city_id: number,
+            country: string, // Only Belgium
+        }
+    ],
 }
 ```
 
 ## POST /
 
-### OK response
+### Request body
 
 ```ts
 {
-    user_id: number,
-    start_date: Date,
-    end_date: Date,
-    tariff_id: number,
-    estimation_id: number,
-    address_id: number,
+    first_name: string,
+    last_name: string,
+    birth_date: Date,
+    email: string,
+    phone_number: string,
+    national_registry_number: string,
+    addresses: [
+        {
+            street: string,
+            city_id: number,
+            country: string, // Only belgium
+        }
+    ],
+    type_id: CustomerType,
+    password: string,
 }
 ```
+
+### Errors
+
+- 400 bad request, bad request data
+- 500 query failed
