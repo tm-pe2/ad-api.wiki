@@ -7,7 +7,7 @@
 ```ts
 {
     [
-        id: number,a
+        id: number,
         city_name: string,
         psotal_code: number
     ]
