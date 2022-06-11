@@ -18,7 +18,7 @@ Easy peasy:
 - [X] POST `/token`
   - Refactor for multiple roles
 
-## [Users](users.md)
+## Users
 
 - [X] GET `/users/self`
 
