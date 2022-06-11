@@ -1,5 +1,3 @@
-[< All routes](README.md)
-
 # Cities routes /cities
 
 ## GET /
