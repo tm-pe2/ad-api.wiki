@@ -18,6 +18,11 @@ Easy peasy:
 - [X] POST `/token`
   - Refactor for multiple roles
 
+
+## Tariffs
+
+- [ ] GET `/tariffs`
+
 ## Users
 
 - [X] GET `/users/self`
