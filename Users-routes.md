@@ -1,5 +1,3 @@
-[< All routes](README.md)
-
 # Users routes /users
 
 ## GET /self
