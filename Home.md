@@ -9,7 +9,7 @@ We want to minimize the calls frontend needs to make
 For example in the previous design `addresses` was a seperate route. It would be preferable to have this included in other routes.
 This way the end-user doesn't need to call addresses seperately. This also simplifies protecting routes.
 
-## [Auth](auth.md)
+## Auth
 
 Easy peasy:
 - [X] POST `/login`
@@ -35,7 +35,7 @@ GET/POST/PUT:
 
 Contains base of user information + employee specific information.
 
-## [Customers](customers.md)
+## Customers
 
 - [X] GET `/customers`
 - [X] GET `/customers/:user_id`
@@ -52,7 +52,7 @@ Contains base of user information + customer specific information.
 
 *No delete! -> front-end disable user instead*
 
-## [Contracts](contract.md)
+## Contracts
 
 - [X] GET `/contracts`
 - [X] GET `/contracts/:user_id`
@@ -80,7 +80,7 @@ GET/POST:
 Consumptions don't need to be updated, maybe no PUT?
 Or just delete and new post?
 
-## [Estimations](estimations.md)
+## Estimations
 
 - [X] GET `/estimations`
 - [X] POST `/estimations`
@@ -105,7 +105,7 @@ Should be easy
 - `/planning`
 - `/planning/:id`
 
-## [Cities](city.md)
+## Cities
 
 - [X] GET `/cities`
 
