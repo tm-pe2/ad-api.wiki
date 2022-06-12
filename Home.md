@@ -53,7 +53,7 @@ Contains base of user information + customer specific information.
 - [ ] GET `/suppliers`
 - [ ] GET `/suppliers/:user_id`
 - [ ] POST `/suppliers`
-- [ ] PUT `/suppliers/:user_id`
+- [ ] PUT `/suppliers`
 
 *No delete! -> front-end disable user instead*
 
