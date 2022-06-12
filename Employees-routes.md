@@ -92,7 +92,7 @@
 - 400 bad request, bad request data
 - 500 query failed
 
-## PUT /user_id
+## PUT /
 
 ### Request body
 
