@@ -92,7 +92,7 @@ Or just delete and new post?
 
 ## Invoices
 
-Should be easy
+To be tested
 - [ ] GET `/invoices`
 - [ ] GET `/invoices/self`
 
