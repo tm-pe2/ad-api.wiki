@@ -92,7 +92,7 @@ Or just delete and new post?
 
 ## Invoices
 
-To be tested
+To be tested (no invoices in db yet)
 - [ ] GET `/invoices`
 - [ ] GET `/invoices/self`
 
