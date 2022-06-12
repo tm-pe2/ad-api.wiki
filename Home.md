@@ -11,7 +11,8 @@ This way the end-user doesn't need to call addresses seperately. This also simpl
 
 ## Auth
 
-Easy peasy:
+Complete and fully functional:
+
 - [X] POST `/login`
   - Seperate query for login information
 - [X] POST `/logout`
@@ -21,7 +22,7 @@ Easy peasy:
 
 ## Tariffs
 
-- [ ] GET `/tariffs`
+- ~~[ ] GET `/tariffs`~~
 
 ## Users
 
@@ -34,13 +35,17 @@ For example addresses is also inside the user, no extra request.
 
 ## Employees
 
+Should be complete:
+
 GET/POST/PUT:  
-- `/employees`
-- `/employees/:user_id`
+- [X] `/employees`
+- [X] `/employees/:user_id`
 
 Contains base of user information + employee specific information.
 
 ## Customers
+
+Should be complete:
 
 - [X] GET `/customers`
 - [X] GET `/customers/:user_id`
@@ -59,10 +64,10 @@ Contains base of user information + customer specific information.
 
 ## Contracts
 
-- [X] GET `/contracts`
-- [X] GET `/contracts/:user_id`
-- [X] POST `/contracts`
-- [X] GET `/contracts/self`
+- [ ] GET `/contracts`
+- [ ] GET `/contracts/:user_id`
+- [ ] POST `/contracts`
+- [ ] GET `/contracts/self`
 
 Will contain user_id and address_id as well.
 
@@ -87,7 +92,6 @@ Or just delete and new post?
 
 ## Estimations
 
-- [X] GET `/estimations`
 - [X] POST `/estimations`
 
 ## Invoices
@@ -113,7 +117,3 @@ To be tested (no invoices in db yet)
 ## Cities
 
 - [X] GET `/cities`
-
-## ~~Tickets~~
-
-*Not in the current database design nor requirements*
