@@ -9,16 +9,21 @@
     [
         id: number,
         user_id: number,
-        start_date: Date,
-        end_date: Date,
-        tariff_id: number,
+        start_date: Date | null,
+        end_date: Date | null,
         estimation_id: number,
+        tariff: {
+            customer_type: string,
+            service_type: ServiceType,
+            value: number,
+        },
         address: {
             id: number,
             street: string,
             city_id: number,
-            country: string, // Only Belgium
-        },
+            house_number: string,
+            country: string, // Only belgium
+        }
     ]
 }
 ```
@@ -32,16 +37,21 @@
     [
         id: number,
         user_id: number,
-        start_date: Date,
-        end_date: Date,
-        tariff_id: number,
+        start_date: Date | null,
+        end_date: Date | null,
         estimation_id: number,
+        tariff: {
+            customer_type: string,
+            service_type: ServiceType,
+            value: number,
+        },
         address: {
             id: number,
             street: string,
             city_id: number,
-            country: string, // Only Belgium
-        },
+            house_number: string,
+            country: string, // Only belgium
+        }
     ]
 }
 ```
@@ -54,30 +64,20 @@
 {
     id: number,
     user_id: number,
-    start_date: Date,
-    end_date: Date,
-    tariff_id: number,
+    start_date: Date | null,
+    end_date: Date | null,
     estimation_id: number,
+    tariff: {
+        customer_type: string,
+        service_type: ServiceType,
+        value: number,
+    },
     address: {
         id: number,
         street: string,
         city_id: number,
-        country: string, // Only Belgium
-    },
-}
-```
-
-## POST /
-
-### OK response
-
-```ts
-{
-    user_id: number,
-    start_date: Date,
-    end_date: Date,
-    tariff_id: number,
-    estimation_id: number,
-    address_id: number,
+        house_number: string,
+        country: string, // Only belgium
+    }
 }
 ```
