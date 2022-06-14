@@ -69,8 +69,13 @@
 ```ts
 {
     read_date: Date,
-    index_value: number,
-    meter_id: number,
+    meters: [
+        {
+            meter_type: string,
+            physical_id: string,
+            index_value: number,
+        }
+    ]
 }
 ```
 
