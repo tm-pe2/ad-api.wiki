@@ -55,19 +55,19 @@ Contains base of user information + customer specific information.
 
 ## Supplier
 
-- [ ] GET `/suppliers`
-- [ ] GET `/suppliers/:user_id`
-- [ ] POST `/suppliers`
-- [ ] PUT `/suppliers`
+- [X] GET `/suppliers`
+- [X] GET `/suppliers/:user_id`
+- [X] POST `/suppliers`
+- [X] PUT `/suppliers`
 
 *No delete! -> front-end disable user instead*
 
 ## Contracts
 
-- [ ] GET `/contracts`
-- [ ] GET `/contracts/:user_id`
-- [ ] POST `/contracts`
-- [ ] GET `/contracts/self`
+- [X] GET `/contracts`
+- [X] GET `/contracts/:user_id`
+- [X] GET `/contracts/self`
+- [ ] ~~POST `/contracts`~~ estimations creates a contract
 
 Will contain user_id and address_id as well.
 
@@ -82,9 +82,9 @@ Will contain user_id and address_id as well.
 GET/POST:
 - [ ] GET `/consumptions/:user_id`
   - Get all consumptions and meters of a user
-- [ ] POST `/consumptions/:meter_id`
+- [ ] POST `/consumptions/:user_id`
   - Used to manual meter readings
-- [ ] GET `/consumptions/self`
+- [ ] (optional) GET `/consumptions/self`
   - Used to generate personal usage graphs
 
 Consumptions don't need to be updated, maybe no PUT?
@@ -99,6 +99,7 @@ Or just delete and new post?
 To be tested (no invoices in db yet)
 - [ ] GET `/invoices`
 - [ ] GET `/invoices/self`
+- [ ] GET `/invoices/:invoice_id/download`
 
 - ~~`invoices/:invoice_id`~~
   - **Unnecessary GET** -> already inside /invoices
@@ -110,9 +111,11 @@ To be tested (no invoices in db yet)
 
 ## Planning
 
-*Unsure of how the front-end works for this.*
-- `/planning`
-- `/planning/:id`
+- [X] GET `/plannings`
+- [X] PATCH `/plannings/:planning_id`
+- [ ] Function to automatically make planning
+  - [X] When contract gets made
+  - [ ] When contract is gonna end
 
 ## Cities
 
