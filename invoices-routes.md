@@ -5,12 +5,51 @@
 ### OK response
 
 ```ts
-interface {
-    first_name: string,
-    last_name: string,
-    price: number,
-    due_date: Date,
-    tax: number
+[
+    {
+        id: number,
+        contract_id: number,
+        supplier_id: number,
+        price: number,
+        tax: number,
+        creation_date: Date,
+        due_date: Date,
+        period_start: Date,
+        period_end: Date,
+        status: INVOICE_STATUS,
+        type: INVOICE_TYPE,
+        address: {
+            id: number,
+            street: string,
+            city_id: number,
+            house_number: string,
+            country: string, // Only belgium
+        },
+        customer: {
+            id: number,
+            first_name: string,
+            last_name: string,
+            birth_date: Date,
+            email: string,
+            phone_number: string,
+            national_registry_number: string,
+            customer_type: CustomerType,
+            active: boolean,
+            roles: UserRole[],
+        },
+    }
+]
+
+export enum INVOICE_TYPE {
+    ADVANCE = 1,
+    DEBIT,
+    CREDIT,
+}
+
+export enum INVOICE_STATUS {
+    DUE = 1,
+    LATE,
+    PAID,
 }
 ```
 
@@ -19,13 +58,38 @@ interface {
 ### OK response
 
 ```ts
-{
-  interface {
-    first_name: string,
-    last_name: string,
-    price: number,
-    due_date: Date,
-    tax: number
-}  
-}
+[
+    {
+        id: number,
+        contract_id: number,
+        supplier_id: number,
+        price: number,
+        tax: number,
+        creation_date: Date,
+        due_date: Date,
+        period_start: Date,
+        period_end: Date,
+        status: INVOICE_STATUS,
+        type: INVOICE_TYPE,
+        address: {
+            id: number,
+            street: string,
+            city_id: number,
+            house_number: string,
+            country: string, // Only belgium
+        },
+        customer: {
+            id: number,
+            first_name: string,
+            last_name: string,
+            birth_date: Date,
+            email: string,
+            phone_number: string,
+            national_registry_number: string,
+            customer_type: CustomerType,
+            active: boolean,
+            roles: UserRole[],
+        },
+    }
+]
 ```
