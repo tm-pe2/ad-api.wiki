@@ -19,11 +19,6 @@ Complete and fully functional:
 - [X] POST `/token`
   - Refactor for multiple roles
 
-
-## Tariffs
-
-- ~~[ ] GET `/tariffs`~~
-
 ## Users
 
 - [X] GET `/users/self`
@@ -80,11 +75,11 @@ Will contain user_id and address_id as well.
 **In need of clarification:**
 
 GET/POST:
-- [ ] GET `/consumptions/:user_id`
+- [X] GET `/consumptions/:user_id`
   - Get all consumptions and meters of a user
-- [ ] POST `/consumptions/:user_id`
+- [X] POST `/consumptions/:user_id`
   - Used to manual meter readings
-- [ ] (optional) GET `/consumptions/self`
+- [X] (optional) GET `/consumptions/self`
   - Used to generate personal usage graphs
 
 Consumptions don't need to be updated, maybe no PUT?
@@ -97,8 +92,8 @@ Or just delete and new post?
 ## Invoices
 
 To be tested (no invoices in db yet)
-- [ ] GET `/invoices`
-- [ ] GET `/invoices/self`
+- [X] GET `/invoices`
+- [X] GET `/invoices/self`
 - [ ] GET `/invoices/:invoice_id/download`
 
 - ~~`invoices/:invoice_id`~~
