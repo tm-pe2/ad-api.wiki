@@ -14,11 +14,9 @@
     meters: [
         {
             meter_type: MeterType,
-            value: number
         },
         {
             meter_type: MeterType,
-            value: number
         }
     ],
     equipment: EquipmentType[]
