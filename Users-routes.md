@@ -27,6 +27,9 @@
 }
 ```
 
-## PATCH /status/:id
-body contains ``` "status": boolean ```
+## PATCH /:id
+
+{
+  active: boolean
+}
 
