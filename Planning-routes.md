@@ -12,6 +12,8 @@
             id: number,
             first_name: string,
             last_name: string,
+            birth_date: Date,
+            national_registry_number: string,
             email: string,
             phone: string,
             address: {
@@ -20,6 +22,7 @@
                 city_id: number,
                 house_number: string,
                 country: string, // Only belgium
+                city_name: string
             },
         },
         contract_id: number,
@@ -35,7 +38,6 @@
 
 ```ts
 {
-    id: number,
     status: PlanningStatus,
 }
 ```

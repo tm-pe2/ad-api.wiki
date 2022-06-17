@@ -26,3 +26,7 @@
   roles: RoleType[]
 }
 ```
+
+## PATCH /status/:id
+body contains ``` "status": boolean ```
+
