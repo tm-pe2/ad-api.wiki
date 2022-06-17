@@ -38,7 +38,6 @@
 
 ```ts
 {
-    id: number,
     status: PlanningStatus,
 }
 ```
