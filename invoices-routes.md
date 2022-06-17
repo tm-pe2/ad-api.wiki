@@ -90,6 +90,12 @@ export enum INVOICE_STATUS {
             active: boolean,
             roles: UserRole[],
         },
+        tariff: {
+            id: number,
+            customer_type: CustomerType,
+            service_type: ServiceType,
+            value: number,
+        }
     }
 ]
 ```
